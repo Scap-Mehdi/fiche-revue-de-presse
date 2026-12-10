@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiche source</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 14px/1.5 system-ui, sans-serif; width: 320px; margin: 16px; }
+    header { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+    h1 { font-size: 20px; margin: 0; }
+    dl { margin: 0; }
+    dt { font-weight: 650; }
+    dd { margin: 4px 0 12px; overflow-wrap: anywhere; }
+    a { color: #075b9c; }
+    #partager { display: block; padding: 10px 12px; border-radius: 7px; background: #102b59; color: white; text-align: center; text-decoration: none; font-weight: 650; }
+    #partager:hover { background: #16467e; }
+    #partager:not([href]) { opacity: .5; cursor: default; }
+    a:focus-visible { outline: 2px solid #009eb8; outline-offset: 3px; }
+    #status { font-size: 12px; margin-bottom: 0; }
+    @media (prefers-color-scheme: dark) { a { color: #8bcfff; } }
+  </style>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header><img src="icons/icon-48.png" width="32" height="32" alt=""><h1>Fiche source</h1></header>
+  <dl>
+    <dt>Titre</dt>
+    <dd><a id="titre" target="_blank" rel="noopener noreferrer">Titre indisponible</a></dd>
+    <dt>Domaine</dt>
+    <dd id="domaine">Domaine indisponible</dd>
+    <dt>Lien vers l’article</dt>
+    <dd><a id="lien" target="_blank" rel="noopener noreferrer">Lien indisponible</a></dd>
+  </dl>
+  <a id="partager" aria-disabled="true">Partager par mail</a>
+  <p id="status" role="status">Lecture de l’onglet actif…</p>
+</body>
+</html>
