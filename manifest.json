@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Fiche source",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Identifie et partage la source de la page web active.",
   "permissions": [
     "activeTab"

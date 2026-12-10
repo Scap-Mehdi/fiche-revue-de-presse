@@ -1,6 +1,10 @@
 # Fiche source
 
-Version 0.2.0. Extension Manifest V3 pour Chrome et Firefox.
+Version 0.3.0. Extension Manifest V3 pour Chrome et Firefox.
+
+## Identité graphique
+
+Nouvelle charte champêtre « Carnet de presse botanique », inspirée du dépôt [Guiraud-graphics](https://gitlab.com/mehdi_guiraud/Guiraud-graphics). Voir [DESIGN.md](DESIGN.md) pour les couleurs, la typographie et les références. Modes clair et sombre, sans ressource distante.
 
 ## Objectif
 
@@ -29,7 +33,7 @@ Les valeurs sont affichées en texte brut avec `textContent`.
 2. Cliquer sur Code, puis Download ZIP.
 3. Décompresser le ZIP dans un dossier local.
 4. Repérer le dossier contenant directement `manifest.json`,
-   `popup.html`, `popup.js`, `README.md` et le dossier `icons/`.
+   `popup.html`, `popup.css`, `popup.js`, `README.md` et le dossier `icons/`.
 
 ## Chrome
 
